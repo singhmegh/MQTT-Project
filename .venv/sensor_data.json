@@ -1,0 +1,277 @@
+[
+    {
+        "timestamp": "2025-09-15T10:42:07.262010",
+        "temperature": 30.07,
+        "energy_usage": 238.49
+    },
+    {
+        "timestamp": "2025-09-15T10:42:10.263660",
+        "temperature": 20.86,
+        "energy_usage": 347.22
+    },
+    {
+        "timestamp": "2025-09-15T10:42:13.264957",
+        "temperature": 30.04,
+        "energy_usage": 110.75
+    },
+    {
+        "timestamp": "2025-09-15T10:42:16.266368",
+        "temperature": 27.71,
+        "energy_usage": 356.48
+    },
+    {
+        "timestamp": "2025-09-15T10:42:19.268069",
+        "temperature": 27.6,
+        "energy_usage": 142.09
+    },
+    {
+        "timestamp": "2025-09-15T10:42:22.269366",
+        "temperature": 20.54,
+        "energy_usage": 247.67
+    },
+    {
+        "timestamp": "2025-09-15T10:42:25.270906",
+        "temperature": 23.45,
+        "energy_usage": 360.65
+    },
+    {
+        "timestamp": "2025-09-15T10:42:28.272119",
+        "temperature": 28.85,
+        "energy_usage": 406.46
+    },
+    {
+        "timestamp": "2025-09-15T10:42:31.273758",
+        "temperature": 20.31,
+        "energy_usage": 149.45
+    },
+    {
+        "timestamp": "2025-09-15T10:42:34.275319",
+        "temperature": 25.46,
+        "energy_usage": 168.74
+    },
+    {
+        "timestamp": "2025-09-15T10:42:37.277396",
+        "temperature": 24.34,
+        "energy_usage": 426.68
+    },
+    {
+        "timestamp": "2025-09-15T10:42:40.278999",
+        "temperature": 32.6,
+        "energy_usage": 431.07
+    },
+    {
+        "timestamp": "2025-09-15T10:42:43.280141",
+        "temperature": 30.44,
+        "energy_usage": 246.53
+    },
+    {
+        "timestamp": "2025-09-15T10:42:46.281481",
+        "temperature": 23.48,
+        "energy_usage": 164.29
+    },
+    {
+        "timestamp": "2025-09-15T10:42:49.282722",
+        "temperature": 27.98,
+        "energy_usage": 386.37
+    },
+    {
+        "timestamp": "2025-09-15T10:42:52.283945",
+        "temperature": 25.97,
+        "energy_usage": 397.08
+    },
+    {
+        "timestamp": "2025-09-15T10:42:55.285104",
+        "temperature": 32.85,
+        "energy_usage": 430.6
+    },
+    {
+        "timestamp": "2025-09-15T10:42:58.286474",
+        "temperature": 20.86,
+        "energy_usage": 246.41
+    },
+    {
+        "timestamp": "2025-09-15T10:43:01.300992",
+        "temperature": 25.15,
+        "energy_usage": 301.59
+    },
+    {
+        "timestamp": "2025-09-15T10:43:04.302280",
+        "temperature": 25.06,
+        "energy_usage": 177.92
+    },
+    {
+        "timestamp": "2025-09-15T10:43:07.304230",
+        "temperature": 32.73,
+        "energy_usage": 485.61
+    },
+    {
+        "timestamp": "2025-09-15T10:43:10.305741",
+        "temperature": 21.24,
+        "energy_usage": 115.3
+    },
+    {
+        "timestamp": "2025-09-15T10:43:13.307129",
+        "temperature": 22.69,
+        "energy_usage": 327.99
+    },
+    {
+        "timestamp": "2025-09-15T10:43:16.308438",
+        "temperature": 28.21,
+        "energy_usage": 369.82
+    },
+    {
+        "timestamp": "2025-09-15T10:43:19.309695",
+        "temperature": 20.03,
+        "energy_usage": 301.02
+    },
+    {
+        "timestamp": "2025-09-15T10:43:22.311165",
+        "temperature": 33.94,
+        "energy_usage": 280.46
+    },
+    {
+        "timestamp": "2025-09-15T10:43:25.312529",
+        "temperature": 25.95,
+        "energy_usage": 449.74
+    },
+    {
+        "timestamp": "2025-09-15T10:43:28.313933",
+        "temperature": 34.07,
+        "energy_usage": 135.24
+    },
+    {
+        "timestamp": "2025-09-15T10:43:31.315240",
+        "temperature": 21.77,
+        "energy_usage": 187.94
+    },
+    {
+        "timestamp": "2025-09-15T10:43:34.316443",
+        "temperature": 32.08,
+        "energy_usage": 388.31
+    },
+    {
+        "timestamp": "2025-09-15T10:43:37.317614",
+        "temperature": 23.72,
+        "energy_usage": 199.65
+    },
+    {
+        "timestamp": "2025-09-15T10:43:40.318671",
+        "temperature": 21.23,
+        "energy_usage": 124.42
+    },
+    {
+        "timestamp": "2025-09-15T10:43:43.320064",
+        "temperature": 28.93,
+        "energy_usage": 388.56
+    },
+    {
+        "timestamp": "2025-09-15T10:43:46.321333",
+        "temperature": 29.08,
+        "energy_usage": 230.43
+    },
+    {
+        "timestamp": "2025-09-15T10:43:49.322770",
+        "temperature": 25.59,
+        "energy_usage": 201.91
+    },
+    {
+        "timestamp": "2025-09-15T10:43:52.324289",
+        "temperature": 27.15,
+        "energy_usage": 495.35
+    },
+    {
+        "timestamp": "2025-09-15T10:43:55.325931",
+        "temperature": 21.55,
+        "energy_usage": 464.87
+    },
+    {
+        "timestamp": "2025-09-15T10:43:58.327251",
+        "temperature": 22.01,
+        "energy_usage": 269.59
+    },
+    {
+        "timestamp": "2025-09-15T10:44:01.328352",
+        "temperature": 20.94,
+        "energy_usage": 225.65
+    },
+    {
+        "timestamp": "2025-09-15T10:44:04.329954",
+        "temperature": 22.09,
+        "energy_usage": 430.19
+    },
+    {
+        "timestamp": "2025-09-15T10:44:07.331530",
+        "temperature": 26.22,
+        "energy_usage": 427.92
+    },
+    {
+        "timestamp": "2025-09-15T10:44:10.332740",
+        "temperature": 28.07,
+        "energy_usage": 444.06
+    },
+    {
+        "timestamp": "2025-09-15T10:44:13.334138",
+        "temperature": 24.64,
+        "energy_usage": 469.77
+    },
+    {
+        "timestamp": "2025-09-15T10:44:16.335685",
+        "temperature": 21.68,
+        "energy_usage": 199.88
+    },
+    {
+        "timestamp": "2025-09-15T11:13:34.901346",
+        "temperature": 31.85,
+        "energy_usage": 289.98
+    },
+    {
+        "timestamp": "2025-09-15T11:13:37.902461",
+        "temperature": 24.72,
+        "energy_usage": 416.56
+    },
+    {
+        "timestamp": "2025-09-15T11:13:40.904070",
+        "temperature": 20.19,
+        "energy_usage": 270.74
+    },
+    {
+        "timestamp": "2025-09-15T11:13:43.905436",
+        "temperature": 21.75,
+        "energy_usage": 409.07
+    },
+    {
+        "timestamp": "2025-09-15T11:13:46.906474",
+        "temperature": 26.85,
+        "energy_usage": 193.99
+    },
+    {
+        "timestamp": "2025-09-15T11:13:49.908362",
+        "temperature": 23.76,
+        "energy_usage": 287.56
+    },
+    {
+        "timestamp": "2025-09-15T11:13:52.909944",
+        "temperature": 32.05,
+        "energy_usage": 300.53
+    },
+    {
+        "timestamp": "2025-09-15T11:13:55.911306",
+        "temperature": 27.08,
+        "energy_usage": 132.9
+    },
+    {
+        "timestamp": "2025-09-15T11:13:58.912344",
+        "temperature": 23.54,
+        "energy_usage": 408.7
+    },
+    {
+        "timestamp": "2025-09-15T11:36:24.132702",
+        "temperature": 26.65,
+        "energy_usage": 256.74
+    },
+    {
+        "timestamp": "2025-09-15T11:36:27.133894",
+        "temperature": 21.22,
+        "energy_usage": 458.2
+    }
+]
